@@ -1,0 +1,2 @@
+model,threshold,accuracy,default_precision,default_recall,default_f1,roc_auc,pr_auc
+XGBoost,0.55,0.78,0.5,0.58,0.54,0.7772,0.5572
