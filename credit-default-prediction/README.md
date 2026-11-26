@@ -417,7 +417,7 @@ These are ideas, not implemented features:
 
 ## Author
 
-**<Haseeb Tariq>**
+**<Haseeb-Tariq>**
 
 - GitHub: <https://github.com/haseeb-ml-engineer>
 - LinkedIn: <https://www.linkedin.com/in/haseeb-tariq-0x>
